@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Persistent Task List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="card">
+
+        <h1>My Tasks</h1>
+        <p class="intro">Your tasks are saved in this browser, so they are still here after you refresh the page.</p>
+
+        <form id="task-form">
+            <label for="task-input" class="visually-hidden">New task</label>
+            <input type="text" id="task-input" placeholder="Add a new task" autocomplete="off">
+            <button type="submit" class="add-button">Add</button>
+        </form>
+
+        <p id="form-error" role="alert"></p>
+
+        <!-- Shown only when there are no tasks -->
+        <p id="empty-message">No tasks yet. Add your first task above.</p>
+
+        <!-- JavaScript creates every task item inside this list -->
+        <ul id="task-list"></ul>
+
+        <p id="task-summary"></p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
